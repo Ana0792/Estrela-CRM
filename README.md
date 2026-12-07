@@ -2,20 +2,17 @@
 
 Sistema de gerenciamento de clientes desenvolvido em linguagem C.
 
-## Sobre o Projeto
-
-O Estrela CRM foi desenvolvido com o objetivo de simular funcionalidades presentes em sistemas de Customer Relationship Management (CRM), permitindo o gerenciamento de clientes, acompanhamento de interações e organização de atividades comerciais.
+O projeto foi criado para simular funcionalidades presentes em sistemas CRM (Customer Relationship Management), utilizados por empresas para organizar informações de clientes, registrar interações comerciais e auxiliar no acompanhamento de atividades de vendas e relacionamento.
 
 ## Funcionalidades
 
 - Cadastro de clientes
-- Listagem de clientes
-- Busca de clientes por ID
+- Listagem e consulta de clientes
+- Busca por ID
 - Registro de interações
-- Histórico de interações
-- Agenda de tarefas
-- Cadastro de lembretes
-- Dashboard de clientes
+- Histórico de atendimentos
+- Agenda de tarefas e lembretes
+- Dashboard com indicadores de clientes
 - Relatórios comerciais
 - Geração de e-mails personalizados
 
@@ -27,14 +24,14 @@ O Estrela CRM foi desenvolvido com o objetivo de simular funcionalidades present
 - Manipulação de arquivos TXT
 - Programação modular
 
-## Estrutura
+## Estrutura do Projeto
 
-- main.c
-- cliente.c
-- cliente.h
+- `main.c` – Interface de menu e controle do sistema
+- `cliente.c` – Implementação das funcionalidades do CRM
+- `cliente.h` – Estruturas de dados e protótipos das funções
 
 ## Objetivo Acadêmico
 
-Aplicar conceitos de programação estruturada, lógica de programação, organização de dados e desenvolvimento de sistemas administrativos.
+Aplicar conceitos de programação estruturada, lógica de programação, ponteiros, manipulação de arquivos e desenvolvimento de sistemas administrativos.
 
 ⭐ Projeto desenvolvido por Ana Carolina de Proença (Stellavy)
